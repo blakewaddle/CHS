@@ -4,6 +4,8 @@
 // @version      7.0.2-AIO
 // @description  Builds the call handler into Jira's own create form: Identify Employee side panel (sets Reporter), profile card, store calls (site concepts, Facility), Previous cases, Global Tickets, default Space and Work Type, and an Internal note / Reply to customer / Both box (with images). A Settings menu next to Create turns each part on or off. All-in-one production build: includes Plugin-Dropdown-Close 1.5.0, Plugin-Field-Lock 1.4.0, Plugin-KAPreview 1.7.0.
 // @match        https://lovestravelstops.atlassian.net/*
+// @updateURL    https://raw.githubusercontent.com/blakewaddle/CHS/main/CallHandler-AIO.user.js
+// @downloadURL  https://raw.githubusercontent.com/blakewaddle/CHS/main/CallHandler-AIO.user.js
 // @noframes
 // @grant        GM_setValue
 // @grant        GM_getValue
